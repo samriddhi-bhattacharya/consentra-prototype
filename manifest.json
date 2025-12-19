@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Consentra: Real-Time Privacy",
+  "version": "1.0",
+  "description": "Analyzes consent banners for DPDP compliance.",
+  "permissions": ["activeTab", "storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,24 @@
+#consentra-alert {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background: #fff4f4;
+    border: 2px solid #ff4d4d;
+    border-radius: 12px;
+    padding: 15px;
+    z-index: 999999;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    font-family: sans-serif;
+    color: #333;
+}
+
+#consentra-alert h3 { color: #d93025; margin-top: 0; }
+#consentra-alert button {
+    background: #d93025;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
